@@ -10,7 +10,7 @@ importers:
     dependencies:
       '@projectwallace/css-analyzer':
         specifier: ^10.0.0
-        version: 10.0.0
+        version: 10.2.1
     devDependencies:
       '@projectwallace/preset-oxlint':
         specifier: ^0.0.13
@@ -567,12 +567,12 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@projectwallace/css-analyzer@10.0.0':
-    resolution: {integrity: sha512-xk/hi+dvgyC4FU1ru/jvwA00ztEJWnJwp2D3SMgeqhm7Ws2a97v3Yp4zWZqYEvNWILuDPTnCuHaQmVXpEQCd8Q==}
+  '@projectwallace/css-analyzer@10.2.1':
+    resolution: {integrity: sha512-IRNfE14KZchdyPjCkCyNkD+AfNgVuNuVc+2DF8Affk5AO0wd7Xq83EA/PZ636CNA9eqhME0FYKB3mLb/45hZ7A==}
     engines: {node: '>=22.18.0', pnpm: '>=11.0.0'}
 
-  '@projectwallace/css-parser@0.20.0':
-    resolution: {integrity: sha512-DACi18aYryfiiEs/orFYB+1aE9uPkq8DmwwOkrKZydbwqPnP0hUl+0xESnIfbld2p2zF23ufJNfBZyV3HQD0/g==}
+  '@projectwallace/css-parser@0.21.0':
+    resolution: {integrity: sha512-v1sJgii+TrDyQ9x+qa4XJBIekVbO3A5SzamONJ2GR40GoZvK32bp8Kz3XgATRXQMqxThayUxGoDF8egYYu0q1g==}
     engines: {pnpm: '>=11.0.0'}
 
   '@projectwallace/preset-oxlint@0.0.13':
@@ -1766,11 +1766,11 @@ snapshots:
   '@oxlint/binding-win32-x64-msvc@1.99.0':
     optional: true
 
-  '@projectwallace/css-analyzer@10.0.0':
+  '@projectwallace/css-analyzer@10.2.1':
     dependencies:
-      '@projectwallace/css-parser': 0.20.0
+      '@projectwallace/css-parser': 0.21.0
 
-  '@projectwallace/css-parser@0.20.0': {}
+  '@projectwallace/css-parser@0.21.0': {}
 
   '@projectwallace/preset-oxlint@0.0.13(oxlint@1.99.0)':
     dependencies:
